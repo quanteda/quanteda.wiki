@@ -12,6 +12,6 @@
 ### Braces 
 An opening curly brace should never go on its own line and should always be followed by a new line; a closing curly brace should always go on its own line, unless followed by else. Always indent the code inside the curly braces.
 
-### # Formatting
+### Formatting
 Put spaces around operators to aid expression readibility: see sections 3 and 4 here http://cran.r-project.org/web/packages/rockchalk/vignettes/Rstyle.pdf
 use 4 spaces (no tabs!) for indentation
