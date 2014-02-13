@@ -1,6 +1,6 @@
-This note is to help contributors use barely enough git to get through the process of contributing to the project on github. 
+This note is to help contributors use barely enough git to get through the process of contributing to the project on github.  If you haven't set up git yet, start here: https://help.github.com/articles/set-up-git
 
-The instructions here refer to command line operation of git. If you're using a gui client or RStudio's git interface it might be easier and require fewer operations. See the specific client's documentation for details, but they should have buttons that roughly corresponed ot the commands mentioned below. Here are some gui clients:
+The instructions here refer to command line operation of git. If you're using a GUI client or RStudio's git interface it might be easier and require fewer operations. See the specific client's documentation for details, but they should have buttons that approximate the commands mentioned below. Here are some GUI clients:
 
 http://mac.github.com/
 
@@ -12,7 +12,9 @@ Getting started:
 
 To create a copy of quanteda as a local git repository, use the command clone
 
-http://git-scm.com/book/en/Git-Basics-Getting-a-Git-Repository#Cloning-an-Existing-Repository
+`git clone git://github.com/kbenoit/quanteda.git`
+
+(see http://git-scm.com/book/en/Git-Basics-Getting-a-Git-Repository#Cloning-an-Existing-Repository )
 
 
 Branches:
@@ -21,9 +23,9 @@ There are two permanent branches for the project, one called 'master' and one ca
 
 So, for new features and ongoing development, please work on the 'development' branch.
 
-To see what branches there are, and which one you're on use:
+To see what branches there are, and which one you're on, use:
 
-git branch
+`git branch`
 
 To see what branch you're on, and what changes you have made, use
 
@@ -31,8 +33,11 @@ To see what branch you're on, and what changes you have made, use
 
 To switch to a branch, use
 
-`git checkout nameofbranch`
+`git checkout _nameofbranch_`
 
+Switch to the dev branch.
+
+`git checkout dev`
 
 Once you've switched to the dev branch, pull the latest changes from github (the clone command should have automatically set up github as your remote repository:
 
@@ -44,13 +49,20 @@ Add the changes to your next commit, and then commit them:
 
 git add -A
 
-(The -A option here indicates that git will add all changed files and remove and deleted ones)
+(The -A option here indicates that git will add all changed files in your local quanteda directory and remove any deleted ones)
 
 git commit -m 'this is my commit message'
 
 Leave an explanatory message with each commit.
 
-When you are ready 
+When you are ready to upload to github:
+
+`git push origin dev`
+
+You should just be prompted for your github username and password, but depending on how you initially set up get you might have to do some messing around with ssh keys or setting up your origin branch. If you have cloned from github, your origin should already be configured correctly. If the push is successful, you'll see a 'Delta' message. For further help see: https://help.github.com/articles/generating-ssh-keys , but this shouldn't be necessary.
+
+If two people have simultaneously edited the same part of the same file, the push will fail, and you'll be asked to resolve the conflict somehow --- it depends on your setup but usually this involves manually editing the file in a text editor. This is messy, which is why it's usually better to contribute by adding a new .R file than editing one we are already working on. For further help see: http://git-scm.com/book/en/Git-Branching-Basic-Branching-and-Merging#Basic-Merge-Conflicts
+
 
 Useful resources: 
 
