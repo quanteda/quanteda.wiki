@@ -4,7 +4,7 @@ Make small, iterative changes. Contributing a new .R file to the project is a se
 
 Make a small change, test the code, add and commit the changes locally as you go, and then push it to the dev branch on github before you go about working on another aspect of the code. Committing locally about every 30 minutes and pushing to github every 2-3 hours works well, but it depends on how insulated your changes are from the rest of the library.
 
-Each function should encapsulate a single, generalizable behaviour. A function is single operation that a user might want to often, or to more than one text or corpus. If a function is more than 30-50 lines of code, consider whether it can be broken into more than one operation.
+Each function should encapsulate a single, generalizable behaviour. A function is single operation that a user might want to do often, or to more than one text or corpus. If a function is more than 30-50 lines of code, consider whether it can be broken into more than one operation.
 
 ### Suggested Roxygen and Devtools workflow
 
