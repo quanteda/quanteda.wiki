@@ -21,7 +21,7 @@ Branches:
 
 There are two permanent branches for the project, one called 'master' and one called 'dev'. The 'master' branch is a live current release, in the sense that anyone who lands on our github page and follows the instructions will end up with this copy of quanteda. For that reason, we don't want to make changes to the master branch until we have at least run through a few basic example like the one on the readme.
 
-So, for new features and ongoing development, please work on the 'development' branch.
+So, for new features and ongoing development, please work on the 'dev' branch.
 
 To see what branches there are, and which one you're on, use:
 
@@ -39,7 +39,7 @@ Switch to the dev branch.
 
 `git checkout dev`
 
-Once you've switched to the dev branch, pull the latest changes from github (the clone command should have automatically set up github as your remote repository:
+Once you've switched to the dev branch, pull the latest changes from github (the clone command should have automatically set up github as your remote repository):
 
 `git pull`
 
