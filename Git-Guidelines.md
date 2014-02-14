@@ -59,7 +59,7 @@ When you are ready to upload to github:
 
 `git push origin dev`
 
-You should just be prompted for your github username and password, but depending on how you initially set up get you might have to do some messing around with ssh keys or setting up your origin branch. If you have cloned from github, your origin should already be configured correctly. If the push is successful, you'll see a 'Delta' message. For further help see: https://help.github.com/articles/generating-ssh-keys , but this shouldn't be necessary.
+You should just be prompted for your github username and password, but depending on how you initially set up git you might have to do some messing around with ssh keys or setting up your origin branch. If you have cloned from github, your origin should already be configured correctly. If the push is successful, you'll see a 'Delta' message. For further help see: https://help.github.com/articles/generating-ssh-keys , but this shouldn't be necessary.
 
 If two people have simultaneously edited the same part of the same file, the push will fail, and you'll be asked to resolve the conflict somehow --- it depends on your setup but usually this involves manually editing the file in a text editor. This is messy, which is why it's usually better to contribute by adding a new .R file than editing one we are already working on. For further help see: http://git-scm.com/book/en/Git-Branching-Basic-Branching-and-Merging#Basic-Merge-Conflicts
 
