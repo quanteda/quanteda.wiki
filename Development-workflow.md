@@ -20,6 +20,10 @@ Each function should encapsulate a single, generalizable behaviour. A function i
 * When finished: 
 * Call document() to generate roxygen and namespace
 * Call check() to see that everything works
+* if check() fails with an opaque error in the examples, try calling document(clean=TRUE) before check()
 * sync with github 
+* If check() fails don't commit to github.
+* Don't commit to github if check fails.
+* After check() has passed, commit to github (dev branch), see [the git guide](https://github.com/kbenoit/quanteda/wiki/Git-Guidelines)
 * If you're really paranoid about breaking something, you can then try: 
  `install_github("quanteda", username="kbenoit", branch="dev")` and run the amicus example from the github readme.
