@@ -15,13 +15,14 @@ Each function should encapsulate a single, generalizable behaviour. A function i
 * Iteratively edit the quanteda file you are changing and run your test script to observe the results until you are finished.
 * All documentation should be in the source-code following the roxygen2 format: https://github.com/yihui/roxygen2#why-use-roxygen2
 * Document at minimum the description, return, param, and examples
+* use data() calls to load data for examples in roxygen
 * Make sure to add roxygen @export tag for publicly facing function (don't edit NAMESPACE manually)
 * Follow the [style guide](https://github.com/kbenoit/quanteda/wiki/Style-guide)
+
 * When finished: 
 * Call document() to generate roxygen and namespace
 * Call check() to see that everything works
 * if check() fails with an opaque error in the examples, try calling document(clean=TRUE) before check()
-* sync with github 
 * If check() fails don't commit to github.
 * Don't commit to github if check fails.
 * After check() has passed, commit to github (dev branch), see [the git guide](https://github.com/kbenoit/quanteda/wiki/Git-Guidelines)
