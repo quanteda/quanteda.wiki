@@ -47,11 +47,11 @@ Make the changes you would like to make. See the suggested [development workflow
 
 Add the changes to your next commit, and then commit them:
 
-git add -A
+`git add -A`
 
 (The -A option here indicates that git will add all changed files in your local quanteda directory and remove any deleted ones)
 
-git commit -m 'this is my commit message'
+`git commit -m 'this is my commit message'`
 
 Leave an explanatory message with each commit.
 
