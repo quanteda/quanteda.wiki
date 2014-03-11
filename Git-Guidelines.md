@@ -12,7 +12,7 @@ Getting started:
 
 To create a copy of quanteda as a local git repository, use the command clone
 
-`git clone git://github.com/kbenoit/quanteda.git`
+`git clone https://github.com/kbenoit/quanteda.git`
 
 (see http://git-scm.com/book/en/Git-Basics-Getting-a-Git-Repository#Cloning-an-Existing-Repository )
 
