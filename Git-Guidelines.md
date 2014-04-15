@@ -8,7 +8,7 @@ http://windows.github.com/
 
 http://www.rstudio.com/ide/docs/version_control/overview
 
-Getting started:
+### Getting started:
 
 To create a copy of quanteda as a local git repository, use the command clone
 
@@ -17,7 +17,7 @@ To create a copy of quanteda as a local git repository, use the command clone
 (see http://git-scm.com/book/en/Git-Basics-Getting-a-Git-Repository#Cloning-an-Existing-Repository )
 
 
-Branches:
+###Branches:
 
 There are two permanent branches for the project, one called 'master' and one called 'dev'. The 'master' branch is a live current release, in the sense that anyone who lands on our github page and follows the instructions will end up with this copy of quanteda. For that reason, we don't want to make changes to the master branch until we have at least run through a few basic example like the one on the readme.
 
@@ -38,6 +38,9 @@ To switch to a branch, use
 Switch to the dev branch.
 
 `git checkout dev`
+
+
+### Pulling and pushing changes
 
 Once you've switched to the dev branch, pull the latest changes from github (the clone command should have automatically set up github as your remote repository):
 
@@ -63,6 +66,19 @@ You should just be prompted for your github username and password, but depending
 
 If two people have simultaneously edited the same part of the same file, the push will fail, and you'll be asked to resolve the conflict somehow --- it depends on your setup but usually this involves manually editing the file in a text editor. This is messy, which is why it's usually better to contribute by adding a new .R file than editing one we are already working on. For further help see: http://git-scm.com/book/en/Git-Branching-Basic-Branching-and-Merging#Basic-Merge-Conflicts
 
+### Merging dev branch into master
+
+When the dev branch has been well-tested and doesn't contain too much experimental code, it can be merged into the master branch to update the 'official' version. To do this:
+
+Switch to master branch:
+
+`git checkout master`
+
+Merge in the dev branch:
+
+`git merge dev`
+
+If there is a conflict (the same lines in the same file have been edited in different ways on the two branches), use `git mergetool` to try to manually merge the files.
 
 Useful resources: 
 
