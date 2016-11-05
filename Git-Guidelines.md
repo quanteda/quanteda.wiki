@@ -8,7 +8,7 @@ http://windows.github.com/
 
 http://www.rstudio.com/ide/docs/version_control/overview
 
-### Getting started:
+### Getting started
 
 To create a copy of quanteda as a local git repository, use the command clone
 
@@ -17,7 +17,7 @@ To create a copy of quanteda as a local git repository, use the command clone
 (see http://git-scm.com/book/en/Git-Basics-Getting-a-Git-Repository#Cloning-an-Existing-Repository )
 
 
-###Branches:
+### Branches
 
 There are two permanent branches for the project, one called 'master' and one called 'dev'. The 'master' branch is a live current release, in the sense that anyone who lands on our github page and follows the instructions will end up with this copy of quanteda. For that reason, we don't want to make changes to the master branch until we have at least run through a few basic example like the one on the readme.
 
@@ -58,7 +58,7 @@ Add the changes to your next commit, and then commit them:
 
 Leave an explanatory message with each commit.
 
-When you are ready to upload to github:
+When you are ready to upload to github (assuming the branch you are working on is named `dev`):
 
 `git push origin dev`
 
