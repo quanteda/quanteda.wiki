@@ -20,6 +20,7 @@ An opening curly brace should never go on its own line and should always be foll
 Put spaces around operators to aid expression readibility: see sections 3 and 4 [here](http://cran.r-project.org/web/packages/rockchalk/vignettes/Rstyle.pdf) and the section **Syntax: Spacing** in [Advanced R](http://adv-r.had.co.nz/Style.html).
 
 In **quanteda**, we use 4 spaces (spaces, never tabs) for indentation.  Why?
+
 1.  It aids readability (and space is cheap!).  
 2.  It reminds us of Python.  
 3.  Mickey Mouse has four fingers, not two.  
