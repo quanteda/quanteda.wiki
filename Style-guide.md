@@ -2,7 +2,7 @@
 
 * Source files use the extension .R (not .r).
 * In general we have one function per .R file, although closely related functions (e.g. translation) are grouped in single .R files.
-* Use meaningful lowercase names, in snake_case, for source files with words separated by underscores e.g. `tokens.R`, text `model_wordscores.R`, etc.
+* Use meaningful lowercase names, in snake_case, for source files with words separated by underscores e.g. `tokens.R`,  `text_model_wordscores.R`, etc.
 
 ### Function and Variable names
 
