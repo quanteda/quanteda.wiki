@@ -1,6 +1,6 @@
 The documentation website (https://docs.quanteda.io) should be build by the latest **quanteda** on CRAN to avoid confusion caused by different function specifications between the CRAN and Github versions. To ensure this, we separated the website to the `gh_pages` branch, which should only be rebuilt between updating CRAN and accepting new pull requests.
 
-Building a website is simply to run `pkgdown::build_site()`. If the site has been built, make a commit and push files in `/docs` to the `gh-pages` branch. It can be done by `git subtree push --prefix docs origin gh-pages`.
+Building a website is simply to run `pkgdown::build_site()`. Once the site has been built, make a commit and push files in `/docs` to the `gh-pages` branch. It can be done by `git subtree push --prefix docs origin gh-pages`.
 
 Workflow: 
 
