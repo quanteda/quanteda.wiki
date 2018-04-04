@@ -1,9 +1,0 @@
-This wiki describes guidelines for working on the **quanteda** code base and becoming a contributor.
-
-[Development workflow](https://github.com/kbenoit/quanteda/wiki/Development-workflow)
-
-[Style guide](https://github.com/kbenoit/quanteda/wiki/Style-guide)
-
-[Git workflow](https://github.com/kbenoit/quanteda/wiki/Git-Guidelines)
-
-[Code of conduct](https://github.com/kbenoit/quanteda/blob/master/CONDUCT.md)
