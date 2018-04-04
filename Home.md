@@ -4,6 +4,8 @@ This wiki describes guidelines for working on the **quanteda** code base and bec
 
 [Style guide](https://github.com/kbenoit/quanteda/wiki/Style-guide)
 
+[Updating documentation website](https://github.com/quanteda/quanteda/wiki/Updating-documentation-website)
+
 [Git workflow](https://github.com/kbenoit/quanteda/wiki/Git-Guidelines)
 
 [Code of conduct](https://github.com/kbenoit/quanteda/blob/master/CONDUCT.md)
