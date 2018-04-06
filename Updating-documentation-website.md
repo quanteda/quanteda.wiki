@@ -15,5 +15,7 @@ Building a website is simply to run `pkgdown::build_site()`. Once the website ha
 
 This is a new feature of the latest **pkgdown** package that based on [DocSearch](https://community.algolia.com/docsearch/). We can customize: 
 
-- Look and feel by following the DocSearch documentation (https://community.algolia.com/docsearch/documentation/)
-- Indexing (https://github.com/algolia/docsearch-configs/blob/master/configs/quanteda.json) via pull requests. 
+- Look and feel (https://community.algolia.com/docsearch/documentation/)
+- Indexing (https://github.com/algolia/docsearch-configs/blob/master/configs/quanteda.json) 
+
+Since indexing is done by the DocSearch server every 24 hours, we need to issue a pull requests to change the setting.
