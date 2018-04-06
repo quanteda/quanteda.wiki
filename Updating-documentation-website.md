@@ -18,4 +18,4 @@ This is a new feature of the latest **pkgdown** package that based on [DocSearch
 - Look and feel (https://community.algolia.com/docsearch/documentation/)
 - Indexing (https://github.com/algolia/docsearch-configs/blob/master/configs/quanteda.json) 
 
-Since indexing is done by the DocSearch server every 24 hours, we need to issue a pull requests to change the setting.
+Since indexing is done by the DocSearch server every 24 hours, we need to issue a pull request to change the setting.
