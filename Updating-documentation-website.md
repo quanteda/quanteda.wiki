@@ -10,3 +10,10 @@ Building a website is simply to run `pkgdown::build_site()`. Once the website ha
 4. Push files to website branch by `git subtree push --prefix docs origin gh-pages`
 5. Check [the version number in the reference](http://docs.quanteda.io/reference/index.html) is the same as [the latest CRAN version](https://cran.r-project.org/web/packages/quanteda/index.html)
 6. Done
+
+### Search function
+
+This is a new feature of the latest **pkgdown** package that based on [DocSearch](https://community.algolia.com/docsearch/). We can customize: 
+
+- Look and feel by following the DocSearch documentation (https://community.algolia.com/docsearch/documentation/)
+- Indexing (https://github.com/algolia/docsearch-configs/blob/master/configs/quanteda.json) via pull requests. 
