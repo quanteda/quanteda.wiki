@@ -10,4 +10,4 @@ This wiki describes guidelines for working on the **quanteda** code base and bec
 
 [Code of conduct](https://github.com/kbenoit/quanteda/blob/master/CONDUCT.md)
 
-[RFC: New docvars format](https://github.com/kbenoit/quanteda/blob/master/docvars.md)
+[RFC: New docvars format](https://github.com/quanteda/quanteda/wiki/Proposal-for-changing-docvars)
