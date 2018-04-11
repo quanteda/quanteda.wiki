@@ -1,5 +1,3 @@
-# Proposal for changing docvars
-
 Following team discussions (2018-04-10), here's a proposal for a way to replace the current approach to recording docvars in corpus, tokens, and dfm objects.
 
 ## Core objects
