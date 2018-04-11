@@ -1,3 +1,9 @@
+# quanteda style guide
+
+Style is important, and we want our code to be readable and look great.
+
+In general, we follow the [**tidyverse** style guide](http://style.tidyverse.org), with a few exceptions noted below.
+
 ### Source files
 
 * Source files use the extension .R (not .r).
@@ -11,7 +17,7 @@
 * Use short variable names for very local or temporary variables, and longer explanatory names otherwise.  
 * Use `<-`, not `=`, for assignment.  
 
-### Braces 
+### Braces
 
 An opening curly brace should never go on its own line and should always be followed by a new line; a closing curly brace should always go on its own line, unless followed by else.  Always indent the code inside the curly braces.  See the examples in Hadley Wickham's book [Advanced R](http://adv-r.had.co.nz/Style.html).
 
@@ -25,6 +31,3 @@ In **quanteda**, we use 4 spaces (spaces, never tabs) for indentation.  Why?
 2.  It reminds us of Python.  
 3.  Mickey Mouse has four fingers, not two.  
 4.  Because otherwise you will be water-boarded.  
-
-
-
