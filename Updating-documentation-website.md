@@ -4,12 +4,15 @@ Building a website is simply to run `pkgdown::build_site()`. Once the website ha
 
 #### Workflow
 
+Updating website is easy but note that website will be inaccessible between step 4 to shortly after step 5 (downtime will be around 5 min)
+
 1. Check if you are on the CRAN version by [commit IDs](https://github.com/quanteda/quanteda/releases)
 2. Build website by `pkgdown::build_site()`
 3. Stage all the files in `/docs` and make a commit
-4. Push files to website branch by `git subtree push --prefix docs origin gh-pages`
-5. Check [the version number in the reference](http://docs.quanteda.io/reference/index.html) is the same as [the latest CRAN version](https://cran.r-project.org/web/packages/quanteda/index.html)
-6. Done
+4. Delete the old website branch by `git push origin --delete gh-pages`
+5. Push files to website branch by `git subtree push --prefix docs origin gh-pages`
+6. Check [the version number in the reference](http://docs.quanteda.io/reference/index.html) is the same as [the latest CRAN version](https://cran.r-project.org/web/packages/quanteda/index.html)
+7. Done
 
 ### Search function
 
