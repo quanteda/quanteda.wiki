@@ -18,8 +18,8 @@ Updating website is easy but note that website will be inaccessible between step
 
 #### Partial-update
 
-1. Checkout the latest CRAN version by `git checkout -b [branch name] [commit IDs]` as a separate branch. Branch name can be anything but should be like `CRAN-v1.0.0`; commit IDs are available in [release page](https://github.com/quanteda/quanteda/releases)
-2. On the new branch, merge files that you want to update by `git checkout --patch master [file1] [file2]`. Files are for example `R/corpus-methods-base.R` and `R/corpus_segment.R`
+1. Checkout the latest CRAN version by `git checkout -b [branch name] [commit IDs]` as a separate branch. Branch name can be anything but should be like `CRAN-v1.0.0`; commit IDs are available in the [release page](https://github.com/quanteda/quanteda/releases)
+2. On the new branch, extract files that you want to update from the master by `git checkout --patch master [file1] [file2]`. Files are for example `R/corpus-methods-base.R` and `R/corpus_segment.R`
 3. Build website by `pkgdown::build_site()` or reference by `pkgdown::build_reference()`
 4. Stage all the files in `/docs` and make a commit
 5. Delete the old website branch by `git push origin --delete gh-pages`
