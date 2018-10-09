@@ -33,7 +33,7 @@ I want to redesign the corpus so that:
 
 ## Draft object structure
 
-![](https://www.dropbox.com/s/wqx42ixp49xxgp7/corpus_design.png?dl=1)
+![corpus_design](https://user-images.githubusercontent.com/2182246/46643209-0e6ee580-cb49-11e8-85c7-5d1886532888.png)
 
 ### texts
 - **`_docid`**
