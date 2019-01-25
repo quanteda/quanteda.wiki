@@ -8,7 +8,7 @@ In general, we follow the [**tidyverse** style guide](http://style.tidyverse.org
 
 * Source files use the extension .R (not .r).
 * In general we have one function per .R file, although closely related functions (e.g. translation) are grouped in single .R files.
-* Use meaningful lowercase names, in snake_case, for source files with words separated by underscores e.g. `tokens.R`,  `text_model_wordscores.R`, etc.
+* Use meaningful lowercase names, in snake_case, for source files with words separated by underscores e.g. `tokens.R`,  `textmodel_wordscores.R`, etc.
 
 ### Function and Variable names
 
@@ -31,3 +31,35 @@ In **quanteda**, we use 4 spaces (spaces, never tabs) for indentation.  Why?
 2.  It reminds us of Python.  
 3.  Mickey Mouse has four fingers, not two.  
 4.  Because otherwise you will be water-boarded.  
+
+### Example Object Names
+
+For examples in the **quanteda** documentation and vignettes, we use the following format:
+
+- `coll`: collocations
+- `corp`: corpus
+- `dfmat`: dfm
+- `dict`: dictionary
+- `fcmat`: fcm
+- `kw`: kwic
+- `lis`: list
+- `mat`: matrix
+- `tmod`: textmodel
+- `tstat`: textstat
+- `tplot`: textplot
+- `toks`: tokens
+
+Variations would have the numeric or alpha variant after these names, generally without underscores, e.g. `dictlg`, `dfmat1`, but could also be `corp_orig`, `corp_reshaped`.
+
+### References
+
+We use the [APA style](http://owll.massey.ac.nz/referencing/referencing-journals-in-apa.php) for references in the documentation. If available, the DOI (preferred) or URL (if no DOI available) of the reference is liked with "title" field: `href{doi/url}{Title of Reference}`.
+
+**Examples**
+
+Bondi, M. & Scott, M. (eds) (2010). _Keyness in Texts_. Amsterdam, Philadelphia: John Benjamins.
+
+Laver, M., Benoit, K.R., & Garry, J. (2003). [Extracting Policy Positions From Political Texts Using Words as Data](
+https://doi.org/10.1017/S0003055403000698). _American Political Science Review_, 97(2), 311–331.
+
+ 
