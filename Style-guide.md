@@ -38,6 +38,7 @@ For examples in the **quanteda** documentation and vignettes, we use the followi
 
 - `coll`: collocations
 - `corp`: corpus
+- `dat`: data.frame
 - `dfmat`: dfm
 - `dict`: dictionary
 - `fcmat`: fcm
@@ -59,7 +60,6 @@ We use the [APA style](http://owll.massey.ac.nz/referencing/referencing-journals
 
 Bondi, M. & Scott, M. (eds) (2010). _Keyness in Texts_. Amsterdam, Philadelphia: John Benjamins.
 
-Laver, M., Benoit, K.R., & Garry, J. (2003). [Extracting Policy Positions From Political Texts Using Words as Data](
-https://doi.org/10.1017/S0003055403000698). _American Political Science Review_, 97(2), 311–331.
+Laver, M., Benoit, K.R., & Garry, J. (2003). [Extracting Policy Positions From Political Texts Using Words as Data](https://doi.org/10.1017/S0003055403000698). _American Political Science Review_, 97(2), 311–331.
 
  
