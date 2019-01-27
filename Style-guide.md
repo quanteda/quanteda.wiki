@@ -19,7 +19,15 @@ In general, we follow the [**tidyverse** style guide](http://style.tidyverse.org
 
 ### Braces
 
-An opening curly brace should never go on its own line and should always be followed by a new line; a closing curly brace should always go on its own line, unless followed by else.  Always indent the code inside the curly braces.  See the examples in Hadley Wickham's book [Advanced R](http://adv-r.had.co.nz/Style.html).
+An opening curly brace should never go on its own line and should always be followed by a new line; a closing curly brace should always go on its own line, unless followed by else. Always indent the code inside the curly braces. See the examples in Hadley Wickham's book [Advanced R](http://adv-r.had.co.nz/Style.html).
+
+### Piping
+
+Pipes `%>%` can be used in examples but not in package's functions, because it makes debugging more difficult and induces unnecessarily dependency.
+
+### Return values
+
+`return()` should be used to return values in local variables both in the middle and the end of functions. However, you do not need to use that expression if functions simply call other functions and return their outputs.
 
 ### Formatting
 
