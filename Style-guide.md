@@ -57,12 +57,17 @@ For examples in the **quanteda** documentation and vignettes, we use the followi
 - `tstat`: textstat
 - `tplot`: textplot
 - `toks`: tokens
+- `txt`: character vector of text(s)
 
 Variations would have the numeric or alpha variant after these names, generally without underscores, e.g. `dictlg`, `dfmat1`, but could also be `corp_orig`, `corp_reshaped`.
 
 ### References
 
-We use the [APA style](http://owll.massey.ac.nz/referencing/referencing-journals-in-apa.php) for references in the documentation. If available, the DOI (preferred) or URL (if no DOI available) of the reference is liked with "title" field: `href{doi/url}{Title of Reference}`.
+- We use the [APA style](http://owll.massey.ac.nz/referencing/referencing-journals-in-apa.php) for references in the documentation. 
+- If available, the DOI (preferred) or URL (if no DOI available) of the reference is liked with "title" field: `\href{doi/url}{Title of Reference}`. 
+- The title is printed in italics (`\emph{}`). For page ranges en dashes (`XX--YY`) are used. 
+- The publication year is surrounded by brackets and followed by a full stop. 
+- The first letter of words in titles and journal names is capitalized.
 
 **Examples**
 
