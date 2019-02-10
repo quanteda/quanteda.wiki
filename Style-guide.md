@@ -46,13 +46,14 @@ For examples in the **quanteda** documentation and vignettes, we use the followi
 
 - `coll`: collocations
 - `corp`: corpus
-- `dat`: data.frame
-- `dfmat`: dfm
 - `dict`: dictionary
+- `dat`: data.frame
+- `tab`: table
+- `mat`: matrix
+- `dfmat`: dfm
 - `fcmat`: fcm
 - `kw`: kwic
 - `lis`: list
-- `mat`: matrix
 - `tmod`: textmodel
 - `tstat`: textstat
 - `tplot`: textplot
