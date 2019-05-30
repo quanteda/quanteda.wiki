@@ -12,4 +12,4 @@ This wiki describes guidelines for working on the **quanteda** code base and bec
 
 [RFC: New docvars format](https://github.com/quanteda/quanteda/wiki/Proposal-for-changing-docvars)
 
-[Indexing core objects](https://github.com/quanteda/quanteda/wiki/indexing_core_objects.md)
+[Indexing core objects](https://github.com/quanteda/quanteda/wiki/indexing_core_objects)
